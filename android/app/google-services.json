@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "249635739726",
+    "project_id": "fir-first-project-2dfc5",
+    "storage_bucket": "fir-first-project-2dfc5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:249635739726:android:656a6c6d3605f973a9cb1f",
+        "android_client_info": {
+          "package_name": "com.example.firebase_first_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCU6-buQjg9anXF5NyARGB8T4xl8z9Dez8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
