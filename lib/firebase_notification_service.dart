@@ -43,6 +43,13 @@ class FirebaseNotificationService {
    return token;
   }
 
+  Future<void> onTokenRefresh() async{
+    _firebaseMessaging.onTokenRefresh.listen((token){
+      //call an api
+      //send new token
+    });
+  }
+
   //terminate er function banate hoy
   Future<void> doNothing(RemoteMessage remoteMessage) async{
 
